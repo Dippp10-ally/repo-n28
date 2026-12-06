@@ -6,4 +6,4 @@ Improve handling of missing environment variables
 
 ## Updated
 
-2026-12-05 18:38:43 UTC
+2026-12-06 18:33:54 UTC
